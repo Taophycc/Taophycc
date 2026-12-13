@@ -37,6 +37,8 @@ Physics undergrad building backend systems and exploring the overlap between sof
 
 | Project | Description |
 |---|---|
+
+| [`distributed-rate-limiter`](https://github.com/Taophycc/distributed-ratelimiter) | Golang · Redis · Lua |
 | [`payment-notification-service`](https://github.com/Taophycc/payment-notification-service) | Paystack webhook handler · HMAC-SHA512 · Fastify · Drizzle ORM · Docker |
 | [`DSA`](https://github.com/Taophycc/DSA) | Daily data structures & algorithm practice |
 | [`Computational-Physics`](https://github.com/Taophycc/Computational-Physics) | Physics simulations and numerical methods |
@@ -78,6 +80,7 @@ Physics undergrad building backend systems and exploring the overlap between sof
 
 | Project | Description | Stack |
 |---|---|---|
+| [`distributed-rate-limiter`](https://github.com/Taophycc/distributed-ratelimiter) | Golang · Redis · Lua |
 | [`payment-notification-service`](https://github.com/Taophycc/payment-notification-service) | Paystack webhook service with HMAC-SHA512 auth, JWT, and idempotent event handling | Fastify · TypeScript · Drizzle ORM · PostgreSQL · Docker |
 | [`Video-streaming-server`](https://github.com/Taophycc/Video-streaming-server) | Adaptive HLS streaming server with automated FFmpeg transcoding and Whisper AI subtitles | Node.js · FFmpeg · Whisper AI |
 | [`git-watch`](https://github.com/Taophycc/git-watch) | GitHub activity scheduler with AI-powered audit and automated changelogs | TypeScript · Supabase |
